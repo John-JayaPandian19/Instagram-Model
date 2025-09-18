@@ -1,0 +1,40 @@
+{
+    "story" : [
+    {
+      "id": 1,
+      "user": {
+        "id": "u1",
+        "username": "maria_life",
+        "profilePic": "public/assets/user1PP.webp"
+      },
+      "image": "/assets/story1.webp"
+    },
+    {
+      "id": 2,
+      "user": {
+        "id": "u2",
+        "username": "Clare",
+        "profilePic": "/assets/user2PP.webp"
+      },
+      "image": "/assets/story2.webp"
+    },
+    {
+      "id": 3,
+      "user": {
+        "id": "u3",
+        "username": "jane_smith",
+        "profilePic": "/assets/user3PP.webp"
+      },
+      "image": "/assets/story3.webp"
+    },
+    {
+      "id": 4,
+      "user": {
+        "id": "u4",
+        "username": "Catherine",
+        "profilePic": "/assets/user4PP.webp"
+      },
+      "image": "/assets/story4.webp" 
+    }
+  ]
+}

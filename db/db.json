@@ -1,0 +1,176 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "id": "u1",
+        "username": "maria_life",
+        "profilePic": "/assets/user1PP.webp"
+      },
+      "image": "/assets/postImg1.webp",
+      "caption": "Exploring nature this weekend 🌿",
+      "likes": 132,
+      "comments": [
+        {
+          "userId": "u2",
+          "username": "jane_smith",
+          "comment": "Wow, this place looks amazing!"
+        },
+        {
+          "userId": "u3",
+          "username": "alex_90",
+          "comment": "I wish I could go there too!"
+        }
+      ],
+      "timestamp": "2025-09-10T14:20:00Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": "u2",
+        "username": "Clare",
+        "profilePic": "/assets/user2PP.webp"
+      },
+      "image": "/assets/postImg2.webp",
+      "caption": "Homemade pasta night 🍝❤️",
+      "likes": 89,
+      "comments": [
+        {
+          "userId": "u1",
+          "username": "john_doe",
+          "comment": "That looks delicious!"
+        },
+        {
+          "userId": "u4",
+          "username": "maria_life",
+          "comment": "Recipe please!"
+        }
+      ],
+      "timestamp": "2025-09-09T19:45:00Z"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": "u3",
+        "username": "jane_smith",
+        "profilePic": "/assets/user3PP.webp"
+      },
+      "image": "/assets/postImg3.webp",
+      "caption": "City lights never get old 🌃",
+      "likes": 57,
+      "comments": [
+        {
+          "userId": "u2",
+          "username": "jane_smith",
+          "comment": "Such a vibe!"
+        }
+      ],
+      "timestamp": "2025-09-08T22:30:00Z"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": "u4",
+        "username": "Catherine",
+        "profilePic": "/assets/user4PP.webp"
+      },
+      "image": "/assets/postImg4.webp",
+      "caption": "Sunset therapy 🧡🌅",
+      "likes": 210,
+      "comments": [
+        {
+          "userId": "u1",
+          "username": "john_doe",
+          "comment": "Gorgeous view!"
+        },
+        {
+          "userId": "u3",
+          "username": "alex_90",
+          "comment": "Peaceful 😍"
+        }
+      ],
+      "timestamp": "2025-09-07T18:00:00Z"
+    }
+  ],
+  "profile": {
+    "id": "001",
+    "username": "NoahRajan7",
+    "profilePic": "/assets/MyProfilePic.jpg",
+    "following": 327,
+    "followerCount": 262,
+    "caption": "Life moves pretty fast ,stop and look around once in a while 😌"
+  },
+  "suggestion": [
+    {
+      "id": "u1",
+      "username": "maria_life",
+      "profilePic": "/assets/user1PP.webp"
+    },
+    {
+      "id": "u2",
+      "username": "Clare",
+      "profilePic": "/assets/user2PP.webp"
+    },
+    {
+      "id": "u3",
+      "username": "jane_smith",
+      "profilePic": "/assets/user3PP.webp"
+    },
+    {
+      "id": "u4",
+      "username": "Catherine",
+      "profilePic": "/assets/user4PP.webp"
+    }
+  ],
+  "following": [
+  {
+    "id": "u1",
+    "username": "maria_life",
+    "profilePic": "/assets/user1PP.webp"
+  },
+  {
+    "id": "u2",
+    "username": "john_world",
+    "profilePic": "/assets/user2PP.webp"
+  },
+  {
+    "id": "u3",
+    "username": "emma_craft",
+    "profilePic": "/assets/user3PP.webp"
+  },
+  {
+    "id": "u4",
+    "username": "alex_travel",
+    "profilePic": "/assets/user4PP.webp"
+  }
+]
+,
+  "followers": [
+    {
+  "id": "u2",
+  "username": "john_travel",
+  "profilePic": "/assets/user2PP.webp"
+},
+{
+  "id": "u3",
+  "username": "sophia_codes",
+  "profilePic": "/assets/user3PP.webp"
+},
+{
+  "id": "u4",
+  "username": "daniel_music",
+  "profilePic": "/assets/user4PP.webp"
+},
+{
+  "id": "u5",
+  "username": "emma_art",
+  "profilePic": "/assets/user5PP.webp"
+},
+{
+  "id": "u6",
+  "username": "liam_fitness",
+  "profilePic": "/assets/user6PP.webp"
+}
+
+  ]
+}
